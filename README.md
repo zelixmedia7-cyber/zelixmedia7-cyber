@@ -1,5 +1,2 @@
-# Hi, I'm Zelix Media
-I make short, practical tutorials for creators.
-
-- Editing videos
-- Setting up tools.
+# Welcome to my profile
+![Animated banner](sample-loop.gif)
