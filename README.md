@@ -1,6 +1,5 @@
-# Hi there, I am Zelix Media. Building tools and tutorials for creators.
+# Hi, I'm Zelix Media
+I make short, practical tutorials for creators.
 
-## Currently
-
-- Making short how-to videos
-- Learning new workflows.
+- Editing videos
+- Setting up tools.
